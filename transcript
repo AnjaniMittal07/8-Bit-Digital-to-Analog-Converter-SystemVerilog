@@ -1,0 +1,73 @@
+# Reading E:/VLSI/modelsim_ase/tcl/vsim/pref.tcl
+# Loading project DAC
+# Compile of dac.sv was successful.
+# Compile of dac_tb.sv was successful.
+# 2 compiles, 0 failed with no errors.
+# Load canceled
+vsim dac_tb
+# vsim dac_tb 
+# Start time: 10:51:41 on Jul 06,2026
+# Loading sv_std.std
+# Loading work.dac_tb
+# Loading work.dac
+# ** Error: (vsim-1) Unable to checkout verification license - testbench generation feature (randomize, randcase, randsequence, covergroup) is only supported with QuestaSim.
+#    Time: 0 ps  Iteration: 0  Instance: /dac_tb File: E:/VLSI/dac_tb.sv
+# Error loading design
+# End time: 10:51:42 on Jul 06,2026, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 0
+vlog dac.sv
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:55:02 on Jul 06,2026
+# vlog -reportprogress 300 dac.sv 
+# -- Compiling module dac
+# 
+# Top level modules:
+# 	dac
+# End time: 10:55:02 on Jul 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vlog dac_tb.sv
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:55:19 on Jul 06,2026
+# vlog -reportprogress 300 dac_tb.sv 
+# -- Compiling module dac_tb
+# 
+# Top level modules:
+# 	dac_tb
+# End time: 10:55:19 on Jul 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim dac_tb
+# vsim dac_tb 
+# Start time: 10:55:27 on Jul 06,2026
+# Loading sv_std.std
+# Loading work.dac_tb
+# Loading work.dac
+add wave*
+# ** Error: bad option "wave*": should be one of...
+#   add atv ?options? ?arg arg ...?
+#   add button text action ?disable? ?options? ?help?
+#   add dataflow ?options? ?arg arg ...?
+#   add lists ?options? ?arg arg ...?
+#   add log ?options? ?arg arg ...?
+#   add memory options ?arg arg ...?
+#   add message ?options? ?arg arg ...?
+#   add monitor ?options? ?arg arg ...?
+#   add schematic ?options? ?arg arg ...?
+#   add testbrowser ?options? ?arg arg ...?
+#   add virtual ?options? ?arg arg ...?
+#   add watch ?options? ?arg arg ...?
+#   add wave ?options? ?arg arg ...?
+add wave *
+run -all
+# 
+# ==============================================
+#         DAC VERIFICATION SUMMARY
+# ==============================================
+# Total Checks   : 259
+# PASS           : 259
+# FAIL           : 0
+# Coverage       : 256/256 Input Codes
+# RESULT         : TEST PASSED
+# ==============================================
+# ** Note: $stop    : dac_tb.sv(138)
+#    Time: 2606 ns  Iteration: 0  Instance: /dac_tb
+# Break in Module dac_tb at dac_tb.sv line 138
